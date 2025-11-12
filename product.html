@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สินค้า | ร้านขนมไทยของเรา</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+    <h1>สินค้า</h1>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="product.html">สินค้า</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <br>
+  <section class="product-list">
+    <div class="product">
+      <img src="./images/img1.jpg" alt="img1" width="150">
+      <h3>ขนมตะโก้</h3>
+      <p>ราคา 30 บาท</p>
+      <a href="./page/page.html">ดูรายละเอียด</a>
+    </div>
+    <div class="product">
+      <img src="./images/img2.jpg" alt="img2" width="150">
+      <h3>ขนมบัวลอยเสีบไม้</h3>
+      <p>ราคา 60 บาท</p>
+      <a href="./page/page2.html">ดูรายละเอียด</a>
+    </div>
+    <div class="product">
+      <img src="./images/img3.jpg" alt="img3" width="150">
+      <h3>ขนมตาล</h3>
+      <p>ราคา 40 บาท</p>
+      <button class="btn btn-primary" onclick="showMessage('ขนมตะโก้')">รายละเอียด</button>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 ร้านขนมไทยของเรา</p>
+  </footer>
+  <script>
+    function showMessage() {
+      alert("สวัสดีจาก Alert!");  // แสดงกล่องข้อความ
+      console.log("ปุ่มถูกคลิกแล้ว!"); // แสดงใน Console
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ร้านขนมไทยของเรา</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+   
+    <h1>อยากกลับบ้าน</h1>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="product.html">สินค้า</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+    <section class="mode-toggle">
+      <button class="btn btn-primary" onclick="changeMode()">mode background</button>
+    </section>
+  </header>
+
+  
+  <div class="container my-5">
+    
+    <div class="row justify-content-center g-4">
+      
+      <div class="col-md-4 col-sm-6 mb-4">
+        <div class="card shadow-lg border-0 h-100" style="width: 18rem;">
+          <img src="./images/img1.jpg" class="card-img-top rounded-top" alt="thai Dessert1">
+          <div class="card-body text-center">
+            <h5 class="card-title text-warning fw-bold">ขนมตะโก้</h5>
+            <p class="card-text text-secondary small">ขนมตะโก้ 🍮 เป็นขนมไทยโบราณที่ทั้ง หอม หวาน มัน เค็มนิด ๆ จากกะทิ และมีเอกลักษณ์ตรง
+              “หน้ากะทิขาวนวล” ตัดกับ “ไส้” ด้านล่างที่มักทำจากเผือก ข้าวโพด หรือลูกเดือย.</p>
+            <a href="page/page.html" class="btn btn-primary">รายละเอียด</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100" style="width: 18rem;">
+          <img src="./images/img2.jpg" class="card-img-top" alt="thai Dessert2">
+          <div class="card-body text-center">
+            <h5 class="card-title">ขนมบัวลอยเสียบไม้</h5>
+            <p class="card-text">บัวลอยเสียบไม้ จากขนมหวานทานง่ายที่ใคร ๆ ก็คุ้นเคยอย่างบัวลอยไข่หวาน
+              ตอนนี้มีการยกระดับให้กลายเป็นเมนูที่น่าสนใจมากขึ้น โดยจับมาปรับโฉมเสียใหม่ เป็นบัวลอยเสียบไม้ดูเก๋ไก๋.</p>
+            <a href="page/page2.html" class="btn btn-primary">รายละเอียด</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100" style="width: 18rem;">
+          <img src="./images/img3.jpg" class="card-img-top" alt="thai Dessert3">
+          <div class="card-body text-center">
+            <h5 class="card-title">ขนมตาล</h5>
+            <p class="card-text">ขนมตาล เป็นขนมไทยดั้งเดิม เนื้อขนมมีลักษณะเป็นแป้งสีเหลืองเข้ม นุ่ม ฟู
+              มีกลิ่นตาลหอมหวาน ขนมตาลทำจากเนื้อตาลจากผลตาลที่สุกงอม แป้งข้าวเจ้า กะทิ และน้ำตาล ผสมกันตามกรรมวิธี
+              ใส่กระทงใบตอง โรยมะพร้าวขูด และนำไปนึ่งจนสุก เนื้อลูกตาลยีที่เป็นส่วนผสมในการทำขนมตาล
+              ได้จากการนำผลตาลที่สุกจนเหลืองดำ.</p>
+            <a href="page/page3.html" class="btn btn-primary">รายละเอียด</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    
+  <h3>สินค้าในตะกร้า : <span id="cart">0</span> ชิ้น  </h3>
+  <button class="btn btn-success" onclick="add()">เพิ่มสินค้า</button>
+  <button class="btn btn-danger" onclick="deleteItem()">ลบสินค้า</button>
+  <button class="btn btn-primary" onclick="reset()">รีเซ็ตสินค้า</button>
+
+  <script>
+    let count = 0;
+    //ปุ่มเพิ่มสินค้า
+    function add(){
+      count++; 
+      document.getElementById('cart').innerText = count;
+    }
+    //ปุ่มลบสินค้า
+    function deleteItem(){
+      if(count > 0){
+        count--;
+        document.getElementById('cart').innerText = count;
+      }
+    }
+    //ปุ่มรีเซ็ตสินค้า
+    function reset(){
+      count = 0;
+      document.getElementById('cart').innerText = count;
+    }
+    function changeMode(){
+      document.body.style.backgroundColor = 
+      document.body.style.backgroundColor === 'black' ? 'white' : 'black';
+    }      
+  </script>
+
+
+  <footer>
+    <p>© 2025 My Mini Shop</p>
+  </footer>
+</body>
+
+</html>

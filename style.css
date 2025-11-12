@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+.page {
+  background-color: #dcab0b; /* สีพื้นหลังหัวข้อ */
+  color: white;
+  padding: 10px 20px;
+  width: 100px;;
+  margin: 20px auto; /* จัดให้อยู่ตรงกลางหน้า */
+  border-radius: 8px; /* มุมโค้งเล็กน้อย */
+}
+header {
+  background-color: #dc930b;
+  color: white;
+  padding: 10px ;
+}
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.product {
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: #fff;
+  width: 180px;
+}
+footer {
+  margin-top: 20px;
+  background-color: #dc930b;
+  color: white;
+  padding: 10px 0;
+}
+
